@@ -1,0 +1,11 @@
+---
+id: cn-dsa-004
+category: dsa
+domain: 数据结构与算法
+type: true_false
+difficulty: easy
+tags: [图, BFS]
+question: 在无权图中，BFS 从源点出发可保证首次到达某顶点的路径即为该顶点的最短路径。
+answer: true
+explanation: BFS 按层遍历，首次到达某顶点所经历的边数最少。
+---

@@ -1,0 +1,17 @@
+---
+id: cn-net-004
+category: network
+domain: 计算机网络
+type: single_choice
+difficulty: easy
+tags: [HTTP, 状态码]
+question: HTTP 301 状态码的含义是？
+choices:
+  - 临时重定向（Temporary Redirect）
+  - 永久重定向（Moved Permanently）
+  - 请求成功（OK）
+  - 未找到（Not Found）
+answer: 永久重定向（Moved Permanently）
+answer_index: 1
+explanation: 301 表示资源永久移动到新的 URI；302/307 为临时重定向，200 为成功，404 为未找到。
+---

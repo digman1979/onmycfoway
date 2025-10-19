@@ -1,0 +1,11 @@
+---
+id: cn-lang-004
+category: language
+domain: 编程语言
+type: true_false
+difficulty: medium
+tags: [Go, map]
+question: 在 Go 语言中，遍历 map 的键值对时，迭代顺序是未定义的（不保证稳定）。
+answer: true
+explanation: Go 语言规范未定义 map 的迭代顺序，不应依赖具体顺序。
+---

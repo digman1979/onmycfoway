@@ -1,0 +1,23 @@
+---
+id: cn-lang-001
+category: language
+domain: 编程语言
+type: single_choice
+difficulty: medium
+tags: [Python, 切片, 代码阅读]
+question: |
+  下面 Python 代码的输出是什么？
+  ```python
+  s = "你好,Python!"
+  print(s[2:6])
+  ```
+choices:
+  - 你好,
+  - 好,Pyt
+  - ,Pyt
+  - 好,Py
+answer: 好,Py
+answer_index: 3
+explanation: |
+  索引从 0 开始：s[2] 是“好”，s[6] 是切片的上界（不包含），因此得到“好,Py”。
+---

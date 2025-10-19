@@ -1,0 +1,21 @@
+---
+id: cn-db-001
+category: database
+domain: 数据库
+type: fill_blank
+difficulty: easy
+tags: [事务, ACID]
+question: "事务的 ACID 四大特性分别是：____、____、____、____。请填写中文全称。"
+blanks: 4
+answers:
+  - 原子性
+  - 一致性
+  - 隔离性
+  - 持久性
+answer:
+  - 原子性
+  - 一致性
+  - 隔离性
+  - 持久性
+explanation: ACID 分别是 Atomicity、Consistency、Isolation、Durability，对应中文为原子性、一致性、隔离性、持久性。
+---

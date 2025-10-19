@@ -1,0 +1,17 @@
+---
+id: cn-net-001
+category: network
+domain: 计算机网络
+type: single_choice
+difficulty: easy
+tags: [OSI, 路由选择]
+question: 在 OSI 七层模型中，哪一层主要负责路由选择与跨网段转发？
+choices:
+  - 物理层
+  - 数据链路层
+  - 网络层
+  - 传输层
+answer: 网络层
+answer_index: 2
+explanation: 网络层（Layer 3）负责逻辑寻址与路由选择，例如 IP 协议即工作在该层。
+---

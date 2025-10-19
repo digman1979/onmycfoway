@@ -1,0 +1,19 @@
+---
+id: cn-net-002
+category: network
+domain: 计算机网络
+type: fill_blank
+difficulty: easy
+tags: [TCP, 握手]
+question: "TCP 三次握手的典型报文序列是：____ -> ____ -> ____。"
+blanks: 3
+answers:
+  - SYN
+  - SYN-ACK
+  - ACK
+answer:
+  - SYN
+  - SYN-ACK
+  - ACK
+explanation: 客户端发送 SYN，服务器回 SYN-ACK，客户端回 ACK，连接建立。
+---

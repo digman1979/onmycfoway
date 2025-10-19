@@ -1,0 +1,11 @@
+---
+id: cn-dsa-001
+category: dsa
+domain: 数据结构与算法
+type: true_false
+difficulty: easy
+tags: [二叉搜索树, 遍历]
+question: 二叉搜索树（BST）的中序遍历结果一定是非递减序列。
+answer: true
+explanation: 对 BST 而言，左子树所有键<=根键<=右子树所有键；按中序遍历输出为非递减序列。
+---

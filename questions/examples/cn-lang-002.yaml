@@ -1,0 +1,11 @@
+---
+id: cn-lang-002
+category: language
+domain: 编程语言
+type: true_false
+difficulty: easy
+tags: [JavaScript, 浮点数]
+question: 在 JavaScript 中，表达式 0.1 + 0.2 === 0.3 的结果为 true。
+answer: false
+explanation: 浮点数精度问题导致 0.1 + 0.2 实际为 0.30000000000000004，因此严格相等为 false。
+---
