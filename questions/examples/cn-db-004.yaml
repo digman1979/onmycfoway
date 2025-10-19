@@ -1,0 +1,20 @@
+---
+id: cn-db-004
+category: database
+domain: 数据库
+type: multiple_choice
+difficulty: medium
+tags: [事务隔离级别, 幻读]
+question: 下列哪些现象可能在“可重复读”（Repeatable Read）隔离级别下发生？（可多选）
+choices:
+  - 脏读
+  - 不可重复读
+  - 幻读
+  - 丢失更新
+answers:
+  - 幻读
+answer:
+  - 幻读
+answer_indices: [2]
+explanation: 在大多数实现（如 MySQL InnoDB）中，可重复读可避免脏读与不可重复读，但可能出现幻读；丢失更新需具体实现与并发控制策略而定。
+---

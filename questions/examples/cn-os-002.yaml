@@ -1,0 +1,24 @@
+---
+id: cn-os-002
+category: os
+domain: 操作系统
+type: multiple_choice
+difficulty: medium
+tags: [死锁, 必要条件]
+question: 发生死锁需要同时满足哪些必要条件？（可多选）
+choices:
+  - 互斥
+  - 占有并等待
+  - 可抢占
+  - 循环等待
+answers:
+  - 互斥
+  - 占有并等待
+  - 循环等待
+answer:
+  - 互斥
+  - 占有并等待
+  - 循环等待
+answer_indices: [0, 1, 3]
+explanation: 四个必要条件是：互斥、占有并等待、不可抢占、循环等待。
+---

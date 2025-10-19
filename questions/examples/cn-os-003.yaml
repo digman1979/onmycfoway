@@ -1,0 +1,17 @@
+---
+id: cn-os-003
+category: os
+domain: 操作系统
+type: single_choice
+difficulty: medium
+tags: [内存管理, 页面置换]
+question: 下列哪种页面置换算法最能近似最优（OPT）算法的效果？
+choices:
+  - 先进先出（FIFO）
+  - 最近最少使用（LRU）
+  - 随机（Random）
+  - 时钟（Clock/Second-Chance）
+answer: 最近最少使用（LRU）
+answer_index: 1
+explanation: 在可实现的策略中，LRU 借由“近期访问近似未来访问”的局部性假设，通常最接近 OPT。
+---

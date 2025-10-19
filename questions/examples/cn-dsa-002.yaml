@@ -1,0 +1,17 @@
+---
+id: cn-dsa-002
+category: dsa
+domain: 数据结构与算法
+type: single_choice
+difficulty: easy
+tags: [排序, 复杂度]
+question: 快速排序在平均情况下的时间复杂度是？
+choices:
+  - O(n)
+  - O(n log n)
+  - O(n^2)
+  - O(log n)
+answer: O(n log n)
+answer_index: 1
+explanation: 平均与最好情况下期望复杂度为 O(n log n)，最坏情况下为 O(n^2)。
+---

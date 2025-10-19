@@ -1,0 +1,28 @@
+---
+id: cn-db-002
+category: database
+domain: 数据库
+type: single_choice
+difficulty: easy
+tags: [SQL, 聚合]
+question: |
+  给定表 users(id, name, age) 及如下测试数据：
+  | id | name | age |
+  |----|------|-----|
+  |  1 |  A   |  20 |
+  |  2 |  B   |  20 |
+  |  3 |  C   |  30 |
+
+  执行以下 SQL，结果是多少？
+  ```sql
+  SELECT COUNT(DISTINCT age) FROM users;
+  ```
+choices:
+  - 1
+  - 2
+  - 3
+  - 0
+answer: 2
+answer_index: 1
+explanation: DISTINCT age 的不同取值为 {20,30} 共 2 个。
+---

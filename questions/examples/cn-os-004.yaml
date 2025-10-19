@@ -1,0 +1,17 @@
+---
+id: cn-os-004
+category: os
+domain: 操作系统
+type: single_choice
+difficulty: easy
+tags: [系统调用, POSIX]
+question: 下列哪个是典型的 POSIX 系统调用？
+choices:
+  - printf
+  - fopen
+  - malloc
+  - open
+answer: open
+answer_index: 3
+explanation: printf 与 fopen 属于 C 标准库/GLIBC 提供的封装，最终可能调用 write/open 等系统调用；malloc 也为库函数；open 是系统调用。
+---
