@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/question.schema.json",
+  "title": "CISA 题目（占位）",
+  "description": "题目结构占位 Schema，后续将根据实际题库格式完善。",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string", "description": "题目唯一标识（可选）" },
+    "domain": { "type": "integer", "minimum": 1, "maximum": 5, "description": "所属域（1-5）" },
+    "question": { "type": "string", "description": "题干" },
+    "options": { "type": "array", "items": { "type": "string" }, "description": "选项列表（如为单选/多选题）" },
+    "answer": { "description": "标准答案（可为字符串或数组）" },
+    "explanation": { "type": "string", "description": "解析（可选）" }
+  },
+  "required": ["question"],
+  "additionalProperties": true
+}

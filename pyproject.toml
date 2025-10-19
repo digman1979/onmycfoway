@@ -1,0 +1,71 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cisa-study"
+version = "0.1.0"
+description = "CISA 学习与研究工程脚手架"
+readme = "README.zh-CN.md"
+requires-python = ">=3.11"
+authors = [{ name = "CISA Study" }]
+license = { text = "MIT" }
+keywords = ["CISA", "study", "cli", "schema", "questions"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+]
+
+# 运行 CLI 的控制台脚本
+[project.scripts]
+cisa = "cli.main:app"
+
+[project.dependencies]
+pydantic = ">=2.7"
+typer = ">=0.12.3"
+rich = ">=13.7"
+pandas = ">=2.2"
+ujson = ">=5.10"
+PyYAML = ">=6.0"
+Jinja2 = ">=3.1"
+jsonschema = ">=4.23"
+
+[project.optional-dependencies]
+# 开发与质量工具
+dev = [
+  "ruff>=0.6.9",
+  "black>=24.8.0",
+  "isort>=5.13.2",
+  "pytest>=8.3.0",
+  "pre-commit>=3.8.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+preview = true
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["archive/"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "PYI", "T20"]; # 基本风格/错误 + import 顺序 + 升级建议 + 禁止 print
+ignore = ["E203", "E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
